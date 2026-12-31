@@ -6,8 +6,12 @@ import sys
 import psutil
 import json
 import time
+from dotenv import load_dotenv
 
 # ----------------- ENVIRONMENT VARIABLES -----------------
+# .env file se BOT_TOKEN aur OWNER_ID load karega (agar file hai to)
+load_dotenv()
+
 BOT_TOKEN = os.getenv("BOT_TOKEN")
 OWNER_ID_ENV = os.getenv("OWNER_ID")
 
